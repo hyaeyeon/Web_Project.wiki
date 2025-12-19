@@ -1,4 +1,4 @@
-1. AI 활용(바이브코딩) 생산성과 결과 세미나 보고서
+# AI 활용(바이브코딩) 생산성과 결과 세미나 보고서
 
 ## 프로젝트: 전공 선택 도우미 웹사이트
 
@@ -291,9 +291,3 @@ const s5 = ((100 - Math.min(ceScore, secScore)) / 100) * 10;  // 보완 필요
 **프로젝트**: 전공 선택 도우미 (Major Choice)  
 **기술 스택**: HTML, CSS, JavaScript  
 **AI 활용 도구**: ChatGPT, GitHub Copilot
-
-
-## okok
-
-koko
-
